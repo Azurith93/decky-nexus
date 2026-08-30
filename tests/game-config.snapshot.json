@@ -185,6 +185,26 @@
     "cleanupPrefixes": []
   },
   {
+    "appId": "990080",
+    "displayName": "Hogwarts Legacy",
+    "nexusDomain": "hogwartslegacy",
+    "installDirName": "Hogwarts Legacy",
+    "modsSubdir": "Phoenix/Content/Paks/~mods",
+    "pluginsTxtSubpath": null,
+    "pluginsTxtStyle": null,
+    "installMode": null,
+    "frameworkName": null,
+    "launchOptionsTemplate": null,
+    "prefixTools": [],
+    "manualTools": 0,
+    "hasLauncherBypass": false,
+    "hasSetupInis": false,
+    "hasLogAdapter": false,
+    "hasOwnLauncher": false,
+    "longWaitAtMods": null,
+    "cleanupPrefixes": []
+  },
+  {
     "appId": "1030300",
     "displayName": "Hollow Knight: Silksong",
     "nexusDomain": "hollowknightsilksong",

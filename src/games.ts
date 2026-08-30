@@ -1148,6 +1148,26 @@ export const SUPPORTED_GAMES: Record<number, SupportedGame> = {
       installKind: "copyRoot",
     },
   },
+  990080: {
+    appId: 990080,
+    displayName: "Hogwarts Legacy",
+    nexusDomain: "hogwartslegacy", // verified via Nexus API: game id 5113
+    installDirName: "Hogwarts Legacy", // verified on device
+    // UE4 project codename is "Phoenix", not the public title - Content/
+    // Paks and the real shipping exe both live under Phoenix/, not root.
+    // ~mods is the standard UE4 pak-mount convention (same one Palworld
+    // uses); this folder does not ship with the game.
+    modsSubdir: "Phoenix/Content/Paks/~mods", // TODO verify subfolder pak mounting
+    moddedSaveWarning: false, // TODO verify: no ESP/plugin load order, pure pak overrides like Palworld
+    // Root HogwartsLegacy.exe (verified on device) is a small launcher
+    // stub with the SAME filename as the real shipping binary nested
+    // under Phoenix/Binaries/Win64 - a bare filename here would resolve
+    // to the stub, so this needs the full relative path.
+    processName: "Phoenix/Binaries/Win64/HogwartsLegacy.exe", // verified on device
+    // UE4SS script-mod support exists for this game, but the exact Nexus
+    // upload to require-link (mod ID) is unverified - not guessing at it.
+    // ROADMAP until installed, modded and played on hardware.
+  },
 };
 
 /** Positional params several backend calls need for install-mode dispatch. */
