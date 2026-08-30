@@ -73,6 +73,26 @@
     ]
   },
   {
+    "appId": "275850",
+    "displayName": "No Man's Sky",
+    "nexusDomain": "nomanssky",
+    "installDirName": "No Man's Sky",
+    "modsSubdir": "GAMEDATA/PCBANKS/MODS",
+    "pluginsTxtSubpath": null,
+    "pluginsTxtStyle": null,
+    "installMode": null,
+    "frameworkName": null,
+    "launchOptionsTemplate": null,
+    "prefixTools": [],
+    "manualTools": 0,
+    "hasLauncherBypass": false,
+    "hasSetupInis": false,
+    "hasLogAdapter": false,
+    "hasOwnLauncher": false,
+    "longWaitAtMods": null,
+    "cleanupPrefixes": []
+  },
+  {
     "appId": "292030",
     "displayName": "The Witcher 3",
     "nexusDomain": "witcher3",

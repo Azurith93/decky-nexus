@@ -1148,6 +1148,21 @@ export const SUPPORTED_GAMES: Record<number, SupportedGame> = {
       installKind: "copyRoot",
     },
   },
+  275850: {
+    appId: 275850,
+    displayName: "No Man's Sky",
+    nexusDomain: "nomanssky", // verified via Nexus API: game id 802, ~2875 mods
+    installDirName: "No Man's Sky", // verified on device
+    // Pak overrides only - no ESP/plugin system and no external mod loader.
+    // MODS does not ship with the game (our installer creates it); the base
+    // game's own archives already live beside it in PCBANKS (verified:
+    // NMSARC.*.pak), and community convention is drop-ins there take
+    // precedence, but that precedence itself is untested by us.
+    modsSubdir: "GAMEDATA/PCBANKS/MODS", // TODO verify subfolder pak precedence on device
+    moddedSaveWarning: false, // TODO verify: single save file, no ESP/plugin system like Bethesda games
+    processName: "Binaries/NMS.exe", // verified on device
+    // ROADMAP until installed, modded and played on hardware.
+  },
 };
 
 /** Positional params several backend calls need for install-mode dispatch. */
