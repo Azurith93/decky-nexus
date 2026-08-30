@@ -43,6 +43,7 @@ plugin; treat anything you do with them as untested.
 - Fallout 3
 - Hollow Knight: Silksong
 - Hogwarts Legacy
+- No Man's Sky
 
 ### Requested, not started
 
